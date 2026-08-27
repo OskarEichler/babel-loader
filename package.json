@@ -51,6 +51,7 @@
     "lint": "eslint src test",
     "precommit": "lint-staged",
     "prepublish": "yarn run clean && yarn run build",
+    "prepack": "yarn run build",
     "preversion": "yarn tsc && yarn run test",
     "test": "yarn run lint && yarn run build --source-maps && c8 yarn run test-only",
     "test-only": "node --test test/**/*.test.js"
